@@ -66,6 +66,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="48" height="48" />
+   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/Machine-learning/Machine-learning-original.svg" alt="Machine-learning" width="48" height="48"/>
 </p>
 
 > ## Developer Tools & Deployment
@@ -77,13 +78,13 @@
 ## 🏆 Competitive Programming
 
 <p align="center">
-  <a href="https://codeforces.com/profile/YOUR_HANDLE">
+  <a href="https://codeforces.com/profile/Ayush_Mourya28">
     <img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
-  <a href="https://www.codechef.com/users/YOUR_HANDLE">
+  <a href="https://www.codechef.com/users/ayushmaurya28">
     <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
   </a>
-  <a href="https://leetcode.com/u/YOUR_HANDLE/">
+  <a href="https://leetcode.com/u/Ayush_Maurya28/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
@@ -91,10 +92,10 @@
 ## 🔗 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE">
+  <a href="https://www.linkedin.com/in/ayushmourya28">
     <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:mauryaayush0812@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail&theme=dark" />
   </a>
   <a href="https://github.com/Ayushthecoder2006">
