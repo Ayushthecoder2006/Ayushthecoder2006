@@ -116,11 +116,11 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ayushthecoder2006&color=blue&style=flat-square&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=Ayushthecoder2006&color=blue&style=flat-square&label=Profile+Views&base=1001" />
 </p>
 
 <p align="center">
   <sub>
-    Ayush Mourya · 
+    Ayush Mourya
   </sub>
 </p>
