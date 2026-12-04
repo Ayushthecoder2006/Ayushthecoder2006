@@ -11,17 +11,23 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=anurag-2007&theme=github-dark&mode=dark" alt="anurag-2007's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=anurag-2007&theme=nightowl&hide_border=true&cache_seconds=86400" alt="anurag-2007's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=anurag-2007&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Ayushthecoder2006
+ GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=anurag-2007&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://www.gitskins.com/api/section/stack?username=
+Ayushthecoder2006&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=anurag-2007&theme=github-dark&mode=dark" alt="Anurag Pandit's GitHub Trophies" />
+  <img src="https://www.gitskins.com/api/section/stats?username=
+Ayushthecoder2006&theme=github-dark&mode=dark" alt="
+Ayushthecoder2006 GitHub Trophies" />
 </p>
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=anurag-2007&theme=github-dark&mode=dark" alt="anurag-2007's Activity Graph" />
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=Ayushthecoder2006
+&theme=github-dark&mode=dark" alt="
+Ayushthecoder2006 Activity Graph" />
 </p>
 
 
